@@ -14,14 +14,11 @@ export default function CopyButton({ text }) {
   return (
     <button
       onClick={handleCopy}
-      style={{
-        position: "absolute", top: 10, right: 10,
-        background: copied ? "#22c55e22" : "#ffffff14",
-        border: `1px solid ${copied ? "#22c55e55" : "#ffffff22"}`,
-        color: copied ? "#22c55e" : "#94a3b8",
-        borderRadius: 6, padding: "3px 10px",
-        fontSize: 11, cursor: "pointer", transition: "all 0.2s",
-      }}
+      className={`absolute top-2 right-2 sm:top-2.5 sm:right-2.5 rounded-md px-2.5 py-1 text-[10px] sm:text-[11px] cursor-pointer transition-all duration-200 border ${
+        copied 
+          ? "bg-green-500/20 border-green-500/40 text-green-500" 
+          : "bg-white/5 border-white/10 text-slate-400 hover:bg-white/10 hover:text-slate-300"
+      }`}
     >
       {copied ? "✓ Copied" : "Copy"}
     </button>

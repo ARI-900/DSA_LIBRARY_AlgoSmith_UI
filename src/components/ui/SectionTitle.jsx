@@ -2,16 +2,7 @@
 
 export default function SectionTitle({ children }) {
   return (
-    <h2
-      style={{
-        color: "#f1f5f9",
-        fontSize: 20,
-        fontWeight: 700,
-        margin: "32px 0 14px",
-        borderBottom: "1px solid #1e293b",
-        paddingBottom: 8,
-      }}
-    >
+    <h2 className="text-slate-100 text-lg sm:text-xl font-bold mt-6 sm:mt-8 mb-3 sm:mb-3.5 border-b border-slate-800 pb-2">
       {children}
     </h2>
   );

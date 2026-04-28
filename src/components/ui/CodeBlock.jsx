@@ -4,15 +4,8 @@ import CopyButton from "./CopyButton";
 
 export default function CodeBlock({ code }) {
   return (
-    <div style={{ position: "relative", margin: "10px 0" }}>
-      <pre
-        style={{
-          background: "#0d1117", border: "1px solid #30363d",
-          borderRadius: 10, padding: "18px 16px",
-          overflowX: "auto", fontSize: 13,
-          lineHeight: 1.65, color: "#e6edf3", margin: 0,
-        }}
-      >
+    <div className="relative my-2.5 w-full">
+      <pre className="bg-[#0d1117] border border-[#30363d] rounded-xl p-3.5 sm:p-4 md:p-[18px] pb-4 overflow-x-auto text-[11px] sm:text-[12px] md:text-[13px] leading-relaxed text-[#e6edf3] m-0 w-full max-w-full">
         <code>{code}</code>
       </pre>
       <CopyButton text={code} />

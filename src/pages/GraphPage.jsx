@@ -4,12 +4,14 @@ import Badge from "../components/ui/Badge";
 
 export default function GraphPage() {
   return (
-    <div style={{ textAlign: "center", padding: "80px 20px" }}>
-      <div style={{ fontSize: 64, marginBottom: 16 }}>◎</div>
-      <h1 style={{ color: "#f1f5f9", fontSize: 28, fontWeight: 800, marginBottom: 10 }}>Graph</h1>
-      <p style={{ color: "#64748b", fontSize: 16, marginBottom: 6 }}>This data structure is coming soon.</p>
-      <p style={{ color: "#475569", fontSize: 14 }}>Planned: BFS, DFS, Dijkstra's algorithm, adjacency list representation.</p>
-      <div style={{ marginTop: 24 }}><Badge color="#f59e0b">Coming Soon</Badge></div>
+    <div className="text-center py-16 px-4 md:py-20 md:px-5 w-full animate-in fade-in duration-300">
+      <div className="text-5xl md:text-[64px] mb-4 md:mb-5">◎</div>
+      <h1 className="text-slate-100 text-2xl md:text-[28px] font-extrabold mb-2 md:mb-3">Graph</h1>
+      <p className="text-slate-500 text-sm md:text-base mb-1.5 md:mb-2">This data structure is coming soon.</p>
+      <p className="text-slate-600 text-xs md:text-sm">Planned: BFS, DFS, Dijkstra's algorithm, adjacency list representation.</p>
+      <div className="mt-5 md:mt-6">
+        <Badge color="#f59e0b">Coming Soon</Badge>
+      </div>
     </div>
   );
 }

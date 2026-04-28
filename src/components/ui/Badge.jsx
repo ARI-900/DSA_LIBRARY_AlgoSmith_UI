@@ -3,14 +3,11 @@
 export default function Badge({ children, color = "#3b82f6" }) {
   return (
     <span
+      className="rounded-[5px] px-2 py-[1px] text-[10px] sm:text-[11px] font-semibold border whitespace-nowrap"
       style={{
-        background: color + "22",
+        backgroundColor: `${color}22`,
         color,
-        border: `1px solid ${color}44`,
-        borderRadius: 5,
-        padding: "1px 8px",
-        fontSize: 11,
-        fontWeight: 600,
+        borderColor: `${color}44`,
       }}
     >
       {children}
