@@ -14,9 +14,7 @@ export default function HomePage({ setPage }) {
         <div className="text-4xl md:text-5xl mb-2">⚙️</div>
         <h1 className="text-[28px] sm:text-3xl md:text-[42px] font-extrabold text-slate-50 mt-0 mb-3 tracking-tight break-words">AlgoSmith</h1>
         <p className="text-slate-400 text-[13px] sm:text-sm md:text-base m-0 mb-3 max-w-[560px] mx-auto leading-relaxed">
-          A professional C++ data structures library built to industry standards —
-          modern C++17, CMake build system, full test coverage, and a clean
-          <code className="text-indigo-400 bg-indigo-500/10 px-1.5 py-0.5 rounded ml-1 whitespace-nowrap text-xs sm:text-sm">namespace algosmith</code> API.
+          A high-performance collection of production-grade data structures. AlgoSmith is engineered for memory safety and architectural clarity, providing a robust foundation for modern C++ systems through a minimalist, header-only API.
         </p>
         <p className="text-slate-500 text-[11px] sm:text-[13px] m-0 mb-8 mx-auto">
           Drop it into any project with<br className="sm:hidden" />
@@ -30,7 +28,7 @@ export default function HomePage({ setPage }) {
             Get Started →
           </button>
           <a
-            href="https://github.com/your-username/DSA_LIBRARY" target="_blank" rel="noreferrer"
+            href="https://github.com/ARI-900/DSA_LIBRARY_AlgoSmith_UI" target="_blank" rel="noreferrer"
             className="w-full sm:w-auto bg-white/5 text-slate-200 border border-slate-700/50 hover:bg-white/10 rounded-lg px-6 py-3 sm:py-2.5 text-sm font-semibold no-underline inline-flex justify-center items-center gap-2 transition-all active:scale-95"
           >
             ★ GitHub
